@@ -142,7 +142,7 @@ Free for non-commercial, personal, and academic use. See [LICENSE](LICENSE) for 
 
 Flight dynamics are computed by [JSBSim](https://github.com/JSBSim-Team/jsbsim) (LGPL-2.1), shipped as a separate shared library. Source code including PteroLabs AI's modifications: [PteroLabsAI/jsbsim](https://github.com/PteroLabsAI/jsbsim).
 
-Manual flight runs on [ArduPilot](https://ardupilot.org) (GPL-3.0), shipped as separate executables that PteroSim starts as programs of their own. Source code, with the script that builds them: [PteroLabsAI/ardupilot](https://github.com/PteroLabsAI/ardupilot).
+Manual flight runs on [ArduPilot](https://ardupilot.org) (GPL-3.0), shipped as separate executables that PteroSim starts as programs of their own. Source code, with the script that builds them: [PteroLabsAI/ardupilot](https://github.com/PteroLabsAI/ardupilot/tree/pterolabs/4.7.3).
 
 Camera video streams are encoded by [FFmpeg](https://ffmpeg.org) (LGPL-3.0), shipped as a separate executable built without any GPL component, from the FFmpeg release/8.1 branch with the [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) toolchain. It carries the [OpenH264](https://github.com/cisco/openh264) codec, Copyright (c) 2013 Cisco Systems, Inc. (BSD 2-Clause). `ffmpeg -version` prints the configuration the shipped binary was built with.
 
