@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>UAV Simulation platform</b><br>
-  <sub>PX4 & ArduPilot SITL · Programmable API · Multi-vehicle support</sub>
+  <sub>PX4, ArduPilot & Betaflight SITL · Programmable API · Multi-vehicle support</sub>
 </p>
 
 <p align="center">
@@ -42,17 +42,20 @@
 
 ## About
 
-PteroSim is a UAV simulation platform for drone development, testing, and research. Accurate 6-DOF flight dynamics, native **PX4** and **ArduPilot** SITL support, and a full programmatic API.
+PteroSim is a UAV simulation platform for drone development, testing, and research. 6-DOF flight dynamics, native **PX4**, **ArduPilot** and **Betaflight** SITL support, and a full programmatic API.
 
 ## Features
 
 - 6-DOF flight dynamics, up to 10x real-time
 - Wind and turbulence modeling
-- PX4 and ArduPilot SITL
-- IMU, GPS, barometer, airspeed, camera
+- PX4, ArduPilot and Betaflight SITL
+- Manual flight with a gamepad or the keyboard, through the built-in ArduPilot
+- IMU, GPS, barometer, airspeed, temperature, rangefinder, camera, depth camera
+- Ropes, winches, grippers, net guns and parachutes
+- A vehicle editor inside the simulator
 - Aircraft defined in JSBSim XML, so you can add your own
 - Programmatic gRPC API for multi-drone orchestration
-- Python SDK: `pip install pterosim`
+- Python SDK, shipped in the release: [how to install it](https://pterosimdocs.readthedocs.io/en/latest/getting_started.html)
 
 ## Vehicles
 
@@ -64,9 +67,9 @@ PteroSim is a UAV simulation platform for drone development, testing, and resear
       PX4 · ArduPilot · Betaflight
     </td>
     <td align="center">
-      <img src="pictures/Cobra.png" width="100%"><br>
+      <img src="pictures/Orca.jpg" width="100%"><br>
       <b>Helicopter</b><br>
-      PX4 · ArduPilot
+      ArduPilot
     </td>
   </tr>
   <tr>
