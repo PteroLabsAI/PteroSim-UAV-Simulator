@@ -30,7 +30,7 @@
   <a href="https://www.youtube.com/watch?v=4QMwmZL_3O4">Watch Demo</a> ·
   <a href="https://pterolabs.ai">Website</a> ·
   <a href="https://github.com/PteroLabsAI/PteroSim-UAV-Simulator/releases">Download</a> ·
-  <a href="#quick-start">Quick Start</a> ·
+  <a href="#getting-started">Getting Started</a> ·
   <a href="mailto:info@pterolabs.ai">Contact</a>
 </p>
 
@@ -42,20 +42,19 @@
 
 ## About
 
-PteroSim is a UAV simulation platform for drone development, testing, and research. 6-DOF flight dynamics, native **PX4**, **ArduPilot** and **Betaflight** SITL support, and a full programmatic API.
+PteroSim is a UAV simulation platform for drone development, testing, and research.
 
 ## Features
 
-- 6-DOF flight dynamics, up to 10x real-time
-- Wind and turbulence modeling
+- 6-DOF flight dynamics, up to 10x real-time with a Pro license
+- Wind and turbulence modeling with an Edu or Pro license
 - PX4, ArduPilot and Betaflight SITL
 - Manual flight with a gamepad or the keyboard, through the built-in ArduPilot
 - IMU, GPS, barometer, airspeed, temperature, rangefinder, camera, depth camera
 - Ropes, winches, grippers, net guns and parachutes
-- A vehicle editor inside the simulator
-- Aircraft defined in JSBSim XML, so you can add your own
-- Programmatic gRPC API for multi-drone orchestration
-- Python SDK, shipped in the release: [how to install it](https://pterosimdocs.readthedocs.io/en/latest/getting_started.html)
+- Your own aircraft: JSBSim XML, edited by hand or in the built-in vehicle editor
+- Programmatic gRPC API; several drones at once with an Edu or Pro license
+- [Python SDK](https://github.com/PteroLabsAI/PteroSimScripts#install-the-pterosim-package), shipped in the release
 
 ## Vehicles
 
@@ -142,6 +141,8 @@ Free for non-commercial, personal, and academic use. See [LICENSE](LICENSE) for 
 ## Third-party software
 
 Flight dynamics are computed by [JSBSim](https://github.com/JSBSim-Team/jsbsim) (LGPL-2.1), shipped as a separate shared library. Source code including PteroLabs AI's modifications: [PteroLabsAI/jsbsim](https://github.com/PteroLabsAI/jsbsim).
+
+Manual flight runs on [ArduPilot](https://ardupilot.org) (GPL-3.0), shipped as separate executables that PteroSim starts as programs of their own. Source code, with the script that builds them: [PteroLabsAI/ardupilot](https://github.com/PteroLabsAI/ardupilot).
 
 Camera video streams are encoded by [FFmpeg](https://ffmpeg.org) (LGPL-3.0), shipped as a separate executable built without any GPL component, from the FFmpeg release/8.1 branch with the [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) toolchain. It carries the [OpenH264](https://github.com/cisco/openh264) codec, Copyright (c) 2013 Cisco Systems, Inc. (BSD 2-Clause). `ffmpeg -version` prints the configuration the shipped binary was built with.
 
