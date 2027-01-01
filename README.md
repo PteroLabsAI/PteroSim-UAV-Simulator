@@ -74,7 +74,7 @@ More than 20 aircraft ship with the release, among them an x500, an F450, a Cess
   <img src="pictures/ingenuity.jpg" alt="Ingenuity, the coaxial Mars helicopter" width="49%">
 </p>
 
-Most of them fly with both PX4 and ArduPilot. Orca, Ingenuity, BushRanger, Stork and the Sector D5 have no PX4 profile. The F450 and the Sector D5 also fly with Betaflight.
+Most aircraft in the release fly with both PX4 and ArduPilot. Orca, Ingenuity, BushRanger, Stork and the Sector D5 have no PX4 profile. The F450 and the Sector D5 also fly with Betaflight. The Zeppelin NT has no autopilot and is flown by a script.
 
 ## Add your own aircraft
 
@@ -140,7 +140,7 @@ Camera video streams are encoded by [FFmpeg](https://ffmpeg.org) (LGPL-3.0), shi
 
 Full license texts, the build configuration, and the notices for every library linked into that executable: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-The X-15 model is based on [North American X-15 Plane](https://sketchfab.com/3d-models/north-american-x-15-plane-bf491206ba844282949734b48b938c53) by cmoreau ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified. The sources of the other open models are in the credits of [PteroSimAircrafts](https://github.com/PteroLabsAI/PteroSimAircrafts#credits). The terrain in the title picture and under the X-15 is Google Photorealistic 3D Tiles, streamed through Cesium ion. The map in QGroundControl is Google satellite imagery.
+The X-15 model is based on [North American X-15 Plane](https://sketchfab.com/3d-models/north-american-x-15-plane-bf491206ba844282949734b48b938c53) by cmoreau ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified. The sources of the other open models are in the credits and the NOTICE files of [PteroSimAircrafts](https://github.com/PteroLabsAI/PteroSimAircrafts#credits). The terrain in the title picture and under the X-15 is Google Photorealistic 3D Tiles, streamed through Cesium ion. The map in QGroundControl is Google satellite imagery.
 
 If you use PteroSim in academic work, please also cite JSBSim: Berndt, J. S., Coconnier, B., De Marco, A., & McLeod, S. (2026). JSBSim, An Open Source Flight Dynamics Software Library. *Journal of Open Source Software*, 11(126), 11129. [doi:10.21105/joss.11129](https://doi.org/10.21105/joss.11129)
 
