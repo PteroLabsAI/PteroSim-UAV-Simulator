@@ -28,6 +28,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=4QMwmZL_3O4">Watch Demo</a> ·
+  <a href="https://www.youtube.com/watch?v=21jje4Qebvk">Build Your Own Drone</a> ·
   <a href="https://pterolabs.ai">Website</a> ·
   <a href="https://github.com/PteroLabsAI/PteroSim-UAV-Simulator/releases">Download</a> ·
   <a href="#getting-started">Getting Started</a> ·
@@ -37,7 +38,8 @@
 ---
 
 <p align="center">
-  <img src="pictures/PteroSimPoster.png" alt="PteroSim in action" width="90%">
+  <img src="pictures/hero.jpg" alt="eXplora, a tailsitter VTOL drone, flies a survey below the Matterhorn in PteroSim; beside it QGroundControl shows the mission and the track flown" width="100%"><br>
+  <sub>eXplora, a VTOL tailsitter, on an ArduPilot survey below the Matterhorn, with the same flight live in QGroundControl.</sub>
 </p>
 
 ## About
@@ -50,61 +52,50 @@ PteroSim is a UAV simulation platform for drone development, testing, and resear
 - Wind and turbulence modeling with an Edu or Pro license
 - PX4, ArduPilot and Betaflight SITL
 - Manual flight with a gamepad or the keyboard, through the built-in ArduPilot
+- First-person view with an on-screen display on the F450, the x500 and the Sector D5
 - IMU, GPS, barometer, airspeed, temperature, rangefinder, camera, depth camera
 - Ropes, winches, grippers, net guns and parachutes
+- Aircraft that carry another aircraft and release it in flight
+- Your own Unreal levels and Niagara effects, loaded from paks you make with the [PteroSim Level Kit](https://github.com/PteroLabsAI/PteroSimLevelKit)
 - Your own aircraft: JSBSim XML, edited by hand or in the built-in vehicle editor
 - Programmatic gRPC API; several drones at once with an Edu or Pro license
 - [Python SDK](https://github.com/PteroLabsAI/PteroSimScripts#install-the-pterosim-package), shipped in the release
 
 ## Vehicles
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="pictures/Drone.png" width="100%"><br>
-      <b>Quadcopter</b><br>
-      PX4 · ArduPilot · Betaflight
-    </td>
-    <td align="center">
-      <img src="pictures/Orca.jpg" width="100%"><br>
-      <b>Helicopter</b><br>
-      ArduPilot
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="pictures/Delta.png" width="100%"><br>
-      <b>VTOL</b><br>
-      PX4 · ArduPilot
-    </td>
-    <td align="center">
-      <img src="pictures/Ingenuity.png" width="100%"><br>
-      <b>Coaxial Helicopter</b><br>
-      ArduPilot
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="pictures/Cessna.png" width="100%"><br>
-      <b>Fixed-Wing</b><br>
-      PX4 · ArduPilot
-    </td>
-    <td align="center">
-      <img src="pictures/Tailsitter.png" width="100%"><br>
-      <b>Tailsitter</b><br>
-      PX4 · ArduPilot
-    </td>
-  </tr>
-</table>
+More than 20 aircraft ship with the release: an x500, an F450, a Cessna 172, a standard VTOL, and less usual ones too.
+
+<p align="center">
+  <img src="pictures/swarm.jpg" alt="Eighteen x500 quadcopters over the mountains at sunset" width="49%">
+  <img src="pictures/bushranger.jpg" alt="Three BushRangers, VTOL drones built by The Eye Above, in formation against the sky" width="49%">
+  <img src="pictures/omnicopter.jpg" alt="Omnicopter, a cube with eight reversible propellers" width="49%">
+  <img src="pictures/x15.jpg" alt="X-15 rocket plane" width="49%">
+  <img src="pictures/orca.jpg" alt="Orca, an unmanned helicopter without a tail rotor" width="49%">
+  <img src="pictures/ingenuity.jpg" alt="Ingenuity, the coaxial Mars helicopter" width="49%">
+</p>
+
+Most aircraft in the release are set up for both PX4 and ArduPilot. The F450 and the Sector D5 also fly with Betaflight.
 
 ## Add your own aircraft
 
-The aircraft above are not compiled into the simulator. Each one is a folder of JSBSim XML and glTF meshes, shipped loose in `PteroSimAircrafts/` inside the release, so you can copy one and edit it into your own. You can do this on any license tier, Free included.
+The aircraft are not compiled into the simulator. Each one, except BushRanger, is a folder of JSBSim XML and glTF meshes, shipped loose in `PteroSimAircrafts/` inside the release, so you can copy one and edit it into your own. You can do this on any license tier, Free included.
+
+The video builds a 3DR Iris in the vehicle editor and flies it, without code. [Your Own Aircraft](https://pterosimdocs.readthedocs.io/en/latest/own_aircraft.html) in the docs goes through the same drone step by step.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=21jje4Qebvk"><img src="pictures/tutorial.jpg" alt="Video: build your own drone in PteroSim" width="70%"></a>
+</p>
 
 Examples to copy from: [PteroSimAircrafts](https://github.com/PteroLabsAI/PteroSimAircrafts).
 
+## Add your own level
+
+A level of your own is a map made in Unreal Engine 5.8 and packed with the [PteroSim Level Kit](https://github.com/PteroLabsAI/PteroSimLevelKit). Copy the folder the kit makes into `PteroSim/Mods/` inside the release, and the map appears in the Level list beside the built-in ones. This works on every license tier, Free included. A level loads only in the release it was made for, so run the kit again after an update.
+
+[Your Own Level](https://pterosimdocs.readthedocs.io/en/latest/own_level.html) in the docs goes from an empty map to a flight over it, with a small airfield as the example.
+
 ## Getting Started
-Download the latest release for your platform from [GitHub Releases](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator/releases), extract, and launch PteroSim. See the [documentation](https://pterosimdocs.readthedocs.io/en/latest/) for setup guides and API reference.
+Download the latest release for your platform from [GitHub Releases](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator/releases), extract, and launch PteroSim. It needs an internet connection while it runs. See the [documentation](https://pterosimdocs.readthedocs.io/en/latest/) for setup guides and API reference.
 
 
 ## System Requirements
@@ -125,6 +116,9 @@ Full documentation at [pterosimdocs.readthedocs.io](https://pterosimdocs.readthe
 - [First Steps](https://pterosimdocs.readthedocs.io/en/latest/first_steps.html)
 - [SITL Simulation with PX4](https://pterosimdocs.readthedocs.io/en/latest/sitl_simulation_px4.html)
 - [SITL Simulation with ArduPilot](https://pterosimdocs.readthedocs.io/en/latest/sitl_simulation_ardupilot.html)
+- [SITL Simulation with Betaflight](https://pterosimdocs.readthedocs.io/en/latest/sitl_simulation_betaflight.html)
+- [Your Own Aircraft](https://pterosimdocs.readthedocs.io/en/latest/own_aircraft.html)
+- [Your Own Level](https://pterosimdocs.readthedocs.io/en/latest/own_level.html)
 - [Python API Reference](https://pterosimdocs.readthedocs.io/en/latest/python_api.html)
 
 ## API Examples
@@ -148,6 +142,8 @@ Camera video streams are encoded by [FFmpeg](https://ffmpeg.org) (LGPL-3.0), shi
 
 Full license texts, the build configuration, and the notices for every library linked into that executable: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
+The X-15 model is based on [North American X-15 Plane](https://sketchfab.com/3d-models/north-american-x-15-plane-bf491206ba844282949734b48b938c53) by cmoreau ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified. The ground in the title picture and under the X-15 is Google Photorealistic 3D Tiles.
+
 If you use PteroSim in academic work, please also cite JSBSim: Berndt, J. S., Coconnier, B., De Marco, A., & McLeod, S. (2026). JSBSim, An Open Source Flight Dynamics Software Library. *Journal of Open Source Software*, 11(126), 11129. [doi:10.21105/joss.11129](https://doi.org/10.21105/joss.11129)
 
 ## Reporting Issues
@@ -157,5 +153,5 @@ Bugs and feature requests: [issue tracker](https://github.com/PteroLabsAI/PteroS
 ---
 
 <p align="center">
-  <sub>&copy; 2026 PteroLabs AI</sub>
+  <sub>&copy; 2026-2027 PteroLabs AI</sub>
 </p>
