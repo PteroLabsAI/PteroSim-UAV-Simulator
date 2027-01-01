@@ -38,7 +38,7 @@
 ---
 
 <p align="center">
-  <img src="pictures/hero.jpg" alt="eXplora, a tailsitter VTOL drone, flies a survey below the Matterhorn in PteroSim; beside it QGroundControl shows the mission and the track flown" width="100%"><br>
+  <img src="pictures/hero.jpg" alt="PteroSim beside QGroundControl during a survey flight" width="100%"><br>
   <sub>eXplora, a VTOL tailsitter, on an ArduPilot survey below the Matterhorn, with the same flight live in QGroundControl.</sub>
 </p>
 
@@ -55,15 +55,15 @@ PteroSim is a UAV simulation platform for drone development, testing, and resear
 - First-person view with an on-screen display on the F450, the x500 and the Sector D5
 - IMU, GPS, barometer, airspeed, temperature, rangefinder, camera, depth camera
 - Ropes, winches, grippers, net guns and parachutes
-- Aircraft that carry another aircraft and release it in flight
-- Your own Unreal levels and Niagara effects, loaded from paks you make with the [PteroSim Level Kit](https://github.com/PteroLabsAI/PteroSimLevelKit)
+- Aircraft that carry another aircraft and release it in flight, with an Edu or Pro license
+- Your own Unreal levels and Niagara effects
 - Your own aircraft: JSBSim XML, edited by hand or in the built-in vehicle editor
 - Programmatic gRPC API; several drones at once with an Edu or Pro license
 - [Python SDK](https://github.com/PteroLabsAI/PteroSimScripts#install-the-pterosim-package), shipped in the release
 
 ## Vehicles
 
-More than 20 aircraft ship with the release: an x500, an F450, a Cessna 172, a standard VTOL, and less usual ones too.
+More than 20 aircraft ship with the release, among them an x500, an F450, a Cessna 172 and a standard VTOL.
 
 <p align="center">
   <img src="pictures/swarm.jpg" alt="Eighteen x500 quadcopters over the mountains at sunset" width="49%">
@@ -74,11 +74,11 @@ More than 20 aircraft ship with the release: an x500, an F450, a Cessna 172, a s
   <img src="pictures/ingenuity.jpg" alt="Ingenuity, the coaxial Mars helicopter" width="49%">
 </p>
 
-Most aircraft in the release are set up for both PX4 and ArduPilot. The F450 and the Sector D5 also fly with Betaflight.
+Most of them fly with both PX4 and ArduPilot. Orca, Ingenuity, BushRanger, Stork and the Sector D5 have no PX4 profile. The F450 and the Sector D5 also fly with Betaflight.
 
 ## Add your own aircraft
 
-The aircraft are not compiled into the simulator. Each one, except BushRanger, is a folder of JSBSim XML and glTF meshes, shipped loose in `PteroSimAircrafts/` inside the release, so you can copy one and edit it into your own. You can do this on any license tier, Free included.
+The aircraft are not compiled into the simulator. Each one, except BushRanger, is a folder of JSBSim XML and glTF meshes, shipped loose in [`PteroSim/PteroSimAircrafts/`](https://github.com/PteroLabsAI/PteroSimAircrafts) inside the release. Place one, right-click it in the Outliner, choose **Duplicate**, and edit the copy into your own. You can do this on any license tier, Free included.
 
 The video builds a 3DR Iris in the vehicle editor and flies it, without code. [Your Own Aircraft](https://pterosimdocs.readthedocs.io/en/latest/own_aircraft.html) in the docs goes through the same drone step by step.
 
@@ -86,11 +86,9 @@ The video builds a 3DR Iris in the vehicle editor and flies it, without code. [Y
   <a href="https://www.youtube.com/watch?v=21jje4Qebvk"><img src="pictures/tutorial.jpg" alt="Video: build your own drone in PteroSim" width="70%"></a>
 </p>
 
-Examples to copy from: [PteroSimAircrafts](https://github.com/PteroLabsAI/PteroSimAircrafts).
-
 ## Add your own level
 
-A level of your own is a map made in Unreal Engine 5.8 and packed with the [PteroSim Level Kit](https://github.com/PteroLabsAI/PteroSimLevelKit). Copy the folder the kit makes into `PteroSim/Mods/` inside the release, and the map appears in the Level list beside the built-in ones. This works on every license tier, Free included. A level loads only in the release it was made for, so run the kit again after an update.
+A level of your own is a map made in Unreal Engine 5.8 and packed with the [PteroSim Level Kit](https://github.com/PteroLabsAI/PteroSimLevelKit). It appears in the Level list beside the built-in ones. This works on every license tier, Free included. A level loads only in the release and on the operating system it was made for, so run the kit again after an update.
 
 [Your Own Level](https://pterosimdocs.readthedocs.io/en/latest/own_level.html) in the docs goes from an empty map to a flight over it, with a small airfield as the example.
 
@@ -142,7 +140,7 @@ Camera video streams are encoded by [FFmpeg](https://ffmpeg.org) (LGPL-3.0), shi
 
 Full license texts, the build configuration, and the notices for every library linked into that executable: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-The X-15 model is based on [North American X-15 Plane](https://sketchfab.com/3d-models/north-american-x-15-plane-bf491206ba844282949734b48b938c53) by cmoreau ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified. The ground in the title picture and under the X-15 is Google Photorealistic 3D Tiles.
+The X-15 model is based on [North American X-15 Plane](https://sketchfab.com/3d-models/north-american-x-15-plane-bf491206ba844282949734b48b938c53) by cmoreau ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified. The sources of the other open models are in the credits of [PteroSimAircrafts](https://github.com/PteroLabsAI/PteroSimAircrafts#credits). The terrain in the title picture and under the X-15 is Google Photorealistic 3D Tiles, streamed through Cesium ion. The map in QGroundControl is Google satellite imagery.
 
 If you use PteroSim in academic work, please also cite JSBSim: Berndt, J. S., Coconnier, B., De Marco, A., & McLeod, S. (2026). JSBSim, An Open Source Flight Dynamics Software Library. *Journal of Open Source Software*, 11(126), 11129. [doi:10.21105/joss.11129](https://doi.org/10.21105/joss.11129)
 
